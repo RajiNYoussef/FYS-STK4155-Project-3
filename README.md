@@ -21,9 +21,7 @@ The study considers the following approaches:
 - Neural networks with hard-constrained conditions.
 - Physics-informed neural networks (PINNs).
 
-The performance of the different approaches is evaluated through wavefunction accuracy, probability densities, numerical errors, and probability evolution.
 
-The project also investigates the influence of neural network architecture, activation functions, collocation points, optimization algorithms, learning rates, and loss-function penalty weights.
 
 ## Group Members
 
