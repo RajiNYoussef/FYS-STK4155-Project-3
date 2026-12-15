@@ -1,1 +1,7 @@
 
+numpy
+matplotlib
+scipy
+scikit-learn
+jax
+jupyter
