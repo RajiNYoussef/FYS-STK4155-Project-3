@@ -3,6 +3,7 @@
 **Applied Data Analysis and Machine Learning**  
 *Anvendt dataanalyse og maskinlæring*
 
+
 University of Oslo (UiO) — Autumn 2026
 
 ## Project Overview
